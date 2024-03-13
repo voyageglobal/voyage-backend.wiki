@@ -1,0 +1,1 @@
+# How does look the process of uploading images
