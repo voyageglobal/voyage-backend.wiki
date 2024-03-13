@@ -1,6 +1,6 @@
-# Guides
+# Guides core concepts
 
-## Core concept
+## Story
 **Jon** is a traveler. 
 He is planning to make his next trip and looking for useful information about the cities/places to make a decision.
 
